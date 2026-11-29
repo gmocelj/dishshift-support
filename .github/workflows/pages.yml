@@ -28,7 +28,7 @@ jobs:
       - name: Collect the site
         run: |
           mkdir _site
-          cp -R index.html 404.html sitemap.xml robots.txt style.css site.js assets support privacy terms en sr-Latn _site/
+          cp -R index.html 404.html sitemap.xml robots.txt google*.html style.css site.js assets support privacy terms en sr-Latn es ru de _site/
           touch _site/.nojekyll
 
       - name: Configure Pages

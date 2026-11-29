@@ -1,8 +1,8 @@
 # Dish Shift — website
 
-Home, support (FAQ), **privacy policy** and **terms of use** for the Dish Shift game, in English
-and Serbian (Latin). Static HTML and CSS without trackers; a small optional script sends Serbian,
-Croatian, Bosnian and Montenegrin browsers to the Serbian pages. Deployed to GitHub Pages by
+Home, support (FAQ), **privacy policy** and **terms of use** for the Dish Shift game, in English,
+Serbian (Latin), Spanish, Russian and German. Static HTML and CSS without trackers; a small optional script sends browsers to their
+language (Serbo-Croatian variants to Serbian). Deployed to GitHub Pages by
 `.github/workflows/pages.yml` on every push to `main`.
 
 | Page | URL |
@@ -12,8 +12,8 @@ Croatian, Bosnian and Montenegrin browsers to the Serbian pages. Deployed to Git
 | Privacy | https://gmocelj.github.io/dishshift-support/privacy/ |
 | Terms | https://gmocelj.github.io/dishshift-support/terms/ |
 
-These four addresses are English pages that switch to Serbian for Serbian-language browsers;
-explicit `/<locale>/` links (`en`, `sr-Latn`) keep their language. The Support and Privacy URLs
+These four addresses are English pages that switch to the browser's language;
+explicit `/<locale>/` links (`en`, `sr-Latn`, `es`, `ru`, `de`) keep their language. The Support and Privacy URLs
 are the ones in the App Store and Google Play listings: never move them.
 
 Contact for users: support@trevvy.app or this repository's Issues.
